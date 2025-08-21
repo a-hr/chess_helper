@@ -1,0 +1,7 @@
+.vscode
+.env
+test_boards/
+__pycache__/
+test_parser.py
+*.log
+*.pyc
